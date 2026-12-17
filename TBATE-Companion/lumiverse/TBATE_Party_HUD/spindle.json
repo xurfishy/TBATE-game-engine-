@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "name": "TBATE Party HUD",
+  "identifier": "tbate_party_hud",
+  "author": "Izzy",
+  "github": "https://github.com/YOUR-GITHUB-NAME/tbate-party-hud",
+  "homepage": "https://github.com/YOUR-GITHUB-NAME/tbate-party-hud",
+  "description": "Shows your TBATE party with portraits that match the story's point in time (baby Arthur stays a baby), plus health and mana bars read from the WORLD STATE header. Runs in the browser; uses no model tokens.",
+  "permissions": [],
+  "entry_frontend": "dist/frontend.js"
+}

@@ -1,0 +1,5 @@
+147 location pictures ship in this folder, and the two maps (dicathen.webp and alacrya.webp) ship in maps/, so pictures and the map load from here. One picture, DICATHEN_004 (the current Dicathen map), is too large to bundle and still loads from its web link.
+
+To replace a bundled picture, save your file over it with the same name.
+
+To give a place its own picture, drop a file named after the place's ID (for example TBL-0004.jpg, .png or .webp) into this folder, then turn on "I added my own pictures named after place IDs" in the viewer's settings. Your file then comes first. That setting is off by default so the viewer doesn't ask for files that aren't there.

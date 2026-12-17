@@ -1,0 +1,11 @@
+{
+  "display_name": "TBATE Companion (HMS Reporter TBATE Edition)",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Izzy",
+  "version": "1.2.0",
+  "homePage": "https://github.com/YOUR-GITHUB-NAME/TBATE-Companion"
+}

@@ -3,8 +3,8 @@
   "name": "TBATE Location Viewer",
   "identifier": "tbate_location_viewer",
   "author": "Izzy",
-  "github": "https://github.com/YOUR-GITHUB-NAME/tbate-location-viewer",
-  "homepage": "https://github.com/YOUR-GITHUB-NAME/tbate-location-viewer",
+  "github": "https://github.com/xurfishy/tbate-location-viewer",
+  "homepage": "https://github.com/xurfishy/tbate-location-viewer",
   "description": "Shows a picture of where the story is and a you-are-here dot on the maps of Dicathen and Alacrya, read from the TBATE Living World's ◆ place line. Runs in the browser; uses no model tokens.",
   "permissions": [],
   "entry_frontend": "dist/frontend.js"
